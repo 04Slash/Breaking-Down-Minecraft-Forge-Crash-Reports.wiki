@@ -12,4 +12,6 @@ Crash reports that list a mod, but may not be the issue
 
 Crash reports with no valuable information - Lastest.log
 
+Add page that goes over ingame crashes
+
 Common solutions to various crashes

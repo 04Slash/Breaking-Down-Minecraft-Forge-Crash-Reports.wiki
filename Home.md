@@ -1,4 +1,4 @@
-Welcome to the Dissecting-Crash-Reports wiki! This will be worked on over time and will be updated with common solutions to various crashes with an explanation on how I go about diagnosing said crash.
+Welcome to the Dissecting-Crash-Reports wiki! This wiki will be worked on over time and will be updated with common solutions to various crashes with an explanation on how I go about diagnosing said crash.
 
 Current Pages:
 

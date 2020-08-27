@@ -19,13 +19,13 @@ If you wish to know a little more about _why_ the midnight was involved, then we
 
 So, assuming it wasn't already clear, we now know that The Midnight was trying to register a dimension at the time of the crash. It doesn't appear to list any other mods, so we do not know which mod is already using this dimension ID. In the event that the first bit of information didn't get you anywhere on google, this is a good next step. Try googling the lines with the mod referenced or anything that may seem out of place (so not _net.minecraft_, _java._, _sun.reflect_ or _net.minecraftforge_, etc related).
 
----!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR4.png!
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR4.png!
 
 Before I get into the listed mods, it's important to go over what each of letters means beside each mod. This will always be described at the top of the listed mods. We are hoping for a **E**, which would point out an erroring mod. In some events an E is not there, but we can look at all the letters and see that one mod may have **LCH** while the mod after only has **LC**. This likely means that the first mod with just LC is causing some issues because this indicates where the mod loading stopped.
 
 In the event they are all the same then reference the above information because there's not a whole lot here that will debug the crash. At this point this information is more useful for an outsider to gain more knowledge on which mods are being used and what mod versions are being used.
 
----!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR5.png!
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR5.png!
 
 The next section is the mods section. I have cut most of it out because it's not really relevant and is quite lengthy. Here we, luckily, have a mod, The Midnight, that has the **E** tag which means it had an error while loading. This _usually_ means that The Midnight is involved in the crash and we should look further into the mod. At this point you should be checking for mod updates for The Midnight, and checking for any updates for any mods that The Midnight depends on. Where do I find dependencies?
 

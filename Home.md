@@ -2,8 +2,8 @@ Welcome to the Dissecting-Crash-Reports wiki!
 
 For now this wiki has no content. This will be worked on over time and will be updated with common solutions to various crashes.
 
-> WIP Pages:
-> General section for explaining the basics of reading a crash report
-> Crash reports with mods clearly present in stat trace
-> Crash reports that list a mod, but may not be the issue
-> Common solutions to various crashes
+WIP Pages:
+General section for explaining the basics of reading a crash report
+Crash reports with mods clearly present in stat trace
+Crash reports that list a mod, but may not be the issue
+Common solutions to various crashes

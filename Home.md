@@ -2,9 +2,9 @@ Welcome to the Dissecting-Crash-Reports wiki!
 
 For now this wiki has no content. This will be worked on over time and will be updated with common solutions to various crashes.
 
-WIP Pages:
+[Reading Crash Reports](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-Crash-Reports)
 
-General section for explaining the basics of reading a crash report
+WIP Pages:
 
 Crash reports with mods clearly present in stat trace
 

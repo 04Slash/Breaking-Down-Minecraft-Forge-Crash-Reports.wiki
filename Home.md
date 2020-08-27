@@ -17,3 +17,5 @@ Add page that goes over ingame crashes
 Briefly explain hss_err_pid to the best of my ability.
 
 Common solutions to various crashes
+
+How to find dependencies. - Add link to the end of Reading Crash reports.

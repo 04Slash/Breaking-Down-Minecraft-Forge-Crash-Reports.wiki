@@ -10,4 +10,6 @@ Crash reports with mods clearly present in stat trace
 
 Crash reports that list a mod, but may not be the issue
 
+Crash reports with no valuable information - Lastest.log
+
 Common solutions to various crashes

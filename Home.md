@@ -14,4 +14,6 @@ Crash reports with no valuable information - Lastest.log
 
 Add page that goes over ingame crashes
 
+Briefly explain hss_err_pid to the best of my ability.
+
 Common solutions to various crashes

@@ -1,6 +1,6 @@
-Welcome to the Dissecting-Crash-Reports wiki!
+Welcome to the Dissecting-Crash-Reports wiki! This will be worked on over time and will be updated with common solutions to various crashes.
 
-For now this wiki has no content. This will be worked on over time and will be updated with common solutions to various crashes.
+Current Pages:
 
 [Reading Crash Reports](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-Crash-Reports)
 

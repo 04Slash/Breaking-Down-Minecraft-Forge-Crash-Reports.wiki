@@ -2,7 +2,7 @@ Welcome to the Dissecting-Crash-Reports wiki! This will be worked on over time a
 
 Current Pages:
 
-[Reading Crash Reports](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-Crash-Reports)
+* [Reading Crash Reports](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-Crash-Reports)
 
 WIP Pages:
 

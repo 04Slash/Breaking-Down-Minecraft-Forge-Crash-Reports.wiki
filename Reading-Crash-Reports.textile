@@ -1,69 +1,32 @@
-**"This is the crash report I will be referencing throughout this page.":https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Crash%20Report%202**
+**"This is the crash report I will be referencing throughout this page.":https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Crash%20Report%202** This is here so you can reference the entire report. I will be dissecting it as we go on, so it's not required that you look at it.
 
-So, you have no idea how to read a crash report and would like to learn how to do so. Hopefully by the end of this guide you will better understand what you need to look for. This will not cover every single crash out there. This crash report was chosen because it clearly states what the issue is, with a listed mod, and has LC**E** which will be explained later. Not all crashes will be this clear. The other sections of this wiki should go over what you should do in the event a crash report doesn't clearly lay out the issue.
+So, you have no idea how to read a crash report and would like to learn how to do so. Hopefully by the end of this you will better understand what you need to look for. This will not cover every single crash out there. This crash report was chosen because it clearly states what the issue is, lists the mod with the issue, and has LC**E** which will be explained later. Not all crashes will be this clear. The other sections of this wiki should go over what you should do in the event a crash report doesn't clearly lay out the issue.
 
-<details>
-  <summary>Click to expand</summary>
-Description: There was a severe problem during mod loading that has caused the game to fail
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR2.png!
 
-net.minecraftforge.fml.common.LoaderExceptionModCrash: Caught exception from Midnight (midnight)
-Caused by: java.lang.IllegalArgumentException: Failed to register dimension for id -23, One is already registered
-</details>
+The first part of the log we will be looking at is this section. Here we can see the crash happened during mod loading. It also mentions a mod here, The Midnight, and says why it failed; _"Failed to register dimension for id -23, One is already registered"_. These crashes don't happen too often in 1.12+ because most mods will let forge handle setting all IDs to prevent this issue from happening, however it would appear either The Midnight allows the user to manually set the dimension ID, or another mod has allowed this and Forge is trying to set a biome from The Midnight to an ID that is already taken.
 
-The first part of the log we will be looking at is this section. Here we can see the crash happened during mod loading. It also mentions a mod here, The Midnight, and says why it failed;"Failed to register dimension for id -23, One is already registered". These crashes don't happen too often in 1.12+ because most mods will let forge handle setting all IDs to prevent this issue from happening, however it would appear either The Midnight allows the user to manually set the dimension ID, or another mod has allowed this and Forge is trying to set a biome from The Midnight that is already taken.
+In the event that the crash report doesn't provide any useful information and you have no idea why it's happening, this is generally the section you should be throwing into google to see if any other crashes matches yours, or is similar to yours. You should at least take a glance at the rest of the log before googling since it can give you a better idea as to what's happening. It's also possible that this section gives some very generic information such as _"java.util.concurrent.ExecutionException: java.lang.NullPointerException"_. This likely will not lead to anything while googling, and I'll go over what to do from there. Knowing what may give valid results in google will come with time. If you're getting very generic answers or things that may not be relevant, it might be best to rely on other information in the log.
 
-In the event that the crash report doesn't provide any useful information and you have no idea why it's happening, this is generally the section you should be throwing into google to see if any other crashes matches yours, or is similar to yours.
-
-<details>
-  <summary>Click to expand</summary>
-	at net.minecraftforge.common.DimensionManager.registerDimension(DimensionManager.java:134)
-	at com.mushroom.midnight.common.registry.ModDimensions.register(ModDimensions.java:12)
-	at com.mushroom.midnight.Midnight.preInit(Midnight.java:133)
-	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.lang.reflect.Method.invoke(Method.java:497)
-	at net.minecraftforge.fml.common.FMLModContainer.handleModStateEvent(FMLModContainer.java:637)
-	at sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.lang.reflect.Method.invoke(Method.java:497)
-	at com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:91)
-	at com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:150)
-	at com.google.common.eventbus.Subscriber$1.run(Subscriber.java:76)
-	at com.google.common.util.concurrent.MoreExecutors$DirectExecutor.execute(MoreExecutors.java:399)
-	at com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:71)
-	at com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:116)
-	at com.google.common.eventbus.EventBus.post(EventBus.java:217)
-	at net.minecraftforge.fml.common.LoadController.sendEventToModContainer(LoadController.java:219)
-	at net.minecraftforge.fml.common.LoadController.propogateStateMessage(LoadController.java:197)
-	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.lang.reflect.Method.invoke(Method.java:497)
-	at com.google.common.eventbus.Subscriber.invokeSubscriberMethod(Subscriber.java:91)
-	at com.google.common.eventbus.Subscriber$SynchronizedSubscriber.invokeSubscriberMethod(Subscriber.java:150)
-	at com.google.common.eventbus.Subscriber$1.run(Subscriber.java:76)
-	at com.google.common.util.concurrent.MoreExecutors$DirectExecutor.execute(MoreExecutors.java:399)
-	at com.google.common.eventbus.Subscriber.dispatchEvent(Subscriber.java:71)
-	at com.google.common.eventbus.Dispatcher$PerThreadQueuedDispatcher.dispatch(Dispatcher.java:116)
-	at com.google.common.eventbus.EventBus.post(EventBus.java:217)
-	at net.minecraftforge.fml.common.LoadController.distributeStateMessage(LoadController.java:136)
-	at net.minecraftforge.fml.common.Loader.preinitializeMods(Loader.java:629)
-	at net.minecraftforge.fml.client.FMLClientHandler.beginMinecraftLoading(FMLClientHandler.java:252)
-	at net.minecraft.client.Minecraft.func_71384_a(Minecraft.java:467)
-	at net.minecraft.client.Minecraft.func_99999_d(Minecraft.java:3903)
-	at net.minecraft.client.main.Main.main(SourceFile:123)
-	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.lang.reflect.Method.invoke(Method.java:497)
-	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
-	at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
-<details>
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR3.png!
 
 Next we have this, sometimes lengthy, bit of information following the above section. This section goes over what was happening at the time of the crash, and hopefully mentions which mods were doing _something_ at the time of the crash. If a mod is mentioned here, it's a good idea to start looking further into that mod.
-<pre><code>at com.mushroom.midnight.common.registry.ModDimensions.register(ModDimensions.java:12)
-at com.mushroom.midnight.Midnight.preInit(Midnight.java:133)</code></pre>
-Here we do have a mod mentioned. The mentioned mod will not always be clearly laid out. Over time you should get more familiar with what's a mod and what is not. Here we see "com.mushroom.midnight" which tells use a mod with "midnight" in the name is involved in this crash.
 
-If you wish to know a little more about _why_ the midnight was involed, then we can look a little further down the line at registry.ModDimensions.register
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/CR1.png!
+In the red square we can get an idea as to what mod is causing issues. The mentioned mod will not always be clearly laid out. Over time you should get more familiar with what's a mod and what is not. Here we see "com.mushroom.midnight" which tells us a mod with "midnight" in the name is involved in this crash. This section will be displayed based on how the mod dev has set it up. It could say anything, really.
+
+If you wish to know a little more about _why_ the midnight was involved, then we can look a little further down the first line noted in the green square. Here we see that that the midnight was trying to register a dimension.
+
+So, assuming it wasn't already clear, we now know that The Midnight was trying to register a dimension at the time of the crash. It doesn't appear to list any other mods, so we do not know which mod is already using this dimension ID. In the event that the first bit of information didn't get you anywhere on google, this is a good next step. Try googling the lines with the mod referenced or anything that may seem out of place (so not _net.minecraft_, _java._, _sun.reflect_ or _net.minecraftforge_, etc related).
+
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR4.png!
+
+Before I get into the listed mods, it's important to go over what each of letters means beside each mod. This will always be described at the top of the listed mods. We are hoping for a **E**, which would point out an erroring mod. In some events an E is not there, but we can look at all the letters and see that one mod may have **LCH** while the mod after only has **LC**. This likely means that the first mod with just LC is causing some issues because this indicates where the mod loading stopped.
+
+In the event they are all the same then reference the above information because there's not a whole lot here that will debug the crash. At this point this information is more useful for an outsider to gain more knowledge on which mods are being used and what mod versions are being used.
+
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR5.png!
+
+The next section is the mods section. I have cut most of it out because it's not really relevant and is quite lengthy. Here we, luckily, have a mod, The Midnight, that has the **E** tag which means it had an error while loading. This _usually_ means that The Midnight is involved in the crash and we should look further into the mod. At this point you should be checking for mod updates for The Midnight, and checking for any updates for any mods that The Midnight depends on. Where do I find dependencies?
+
+---Closing

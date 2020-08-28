@@ -14,7 +14,7 @@ These bits of information will be before each line to indicate what each line is
 This is an example of a Fatal issue that isn't important to the crash. It might indicate an issue when we finally do get ingame, but for now this information is not important.
 
 ---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/LL4.png!
-Here we have "a crash report":https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Crash%20Reports/Stattrace%201 where 2 mods are conflicting by adding in the same ID, presumable an item ID. We can see in the stacktrace that nevermine is mentioned, but no other mods. So from the crash report we know that nevermine is one of the mods that are adding the ID. This will likely state the second mod, not the first.
+Here we have "a crash report":https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Crash%20Reports/Stacktrace%201 where 2 mods are conflicting by adding in the same ID, presumable an item ID. We can see in the stacktrace that nevermine is mentioned, but no other mods. So from the crash report we know that nevermine is one of the mods that are adding the ID. This will likely state the second mod, not the first.
 
 ---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/LL5.png!
 Looking through the latest.log we luckily get mention of a statue somewhere. We can see the mod "chocolate" is doing something with statues. By the looks of it, it may be adding statues to a stronghold. Not quite sure on that one but it was the other mod causing a conflict. This is one of those situations where an Info line provided us with useful information.

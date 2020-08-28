@@ -12,3 +12,13 @@ These bits of information will be before each line to indicate what each line is
 
 ---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/LL3.png!
 This is an example of a Fatal issue that isn't important to the crash. It might indicate an issue when we finally do get ingame, but for now this information is not important.
+
+---
+
+
+
+
+
+---If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the text in the bottom right.
+
+---

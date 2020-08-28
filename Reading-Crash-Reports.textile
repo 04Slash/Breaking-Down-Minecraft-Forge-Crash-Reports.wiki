@@ -26,7 +26,7 @@ In the event they are all the same then reference the above information because 
 The next section is the mods section. I have cut most of it out because it's not really relevant and is quite lengthy. Here we, luckily, have a mod, The Midnight, that has the **E** tag which means it had an error while loading. This _usually_ means that The Midnight is involved in the crash and we should look further into the mod. At this point you should be checking for mod updates for The Midnight, and checking for any updates for any mods that The Midnight depends on. Where do I find dependencies? (Link needed)
 
 ---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR6.png!
-In some instances the mods after the errored mod may continue to be loaded. So it's always best to search the crash report for any erroring mods. In this instance we would search for UCE. Because this is a different version of minecraft (1.7.10 vs 1.12.2) the crash report is a little different.
+In some instances the mods after the errored mod may continue to be loaded. So it's always best to search the crash report for any erroring mods. In this instance we would search for UCE because all mods in the modlist have at least UC + one more letter (UCH in this case).
 
 --- (Picture needed, will be added at a later date)
 In 1.14+ Forge made some more changes to the mods section of the crash report. The erroring mod will be clearly stated by having the word "Errored" at the end of it.

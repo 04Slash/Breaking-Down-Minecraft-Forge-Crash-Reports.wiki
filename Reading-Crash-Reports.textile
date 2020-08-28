@@ -33,3 +33,5 @@ The next section is the mods section. I have cut most of it out because it's not
 # If all else fails, there one solution that should always work assuming the issue isn't with Minecraft or Forge itself. That solution is doing a binary search. A binary search would mean to disable half the mods. If the issue persists, then disable half the remaining until you can single out a mod. If the issue does not persist after disabling the first half, then disable all the enabled mods and enable half the remaining. With bigger modpacks it may be better to just remove the mods and place them in a separate folder, or folders, so you have a better idea over what mods are not causing issues.
 
 What should I do when I do find a problematic mod? (Link needed)
+
+If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night theme":https://github.com/enkia/enki-theme with the Javascript text format which can be changed by clicking the text in the bottom right.

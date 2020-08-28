@@ -34,4 +34,6 @@ The next section is the mods section. I have cut most of it out because it's not
 
 What should I do when I do find a problematic mod? (Link needed)
 
-If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the text in the bottom right.
+---If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the text in the bottom right.
+
+---

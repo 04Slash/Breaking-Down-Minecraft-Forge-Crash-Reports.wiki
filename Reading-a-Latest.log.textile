@@ -1,4 +1,4 @@
-Here I will go over what information you should be looking for in a latest.log file but first I should go over a few things.
+---Here I will go over what information you should be looking for in a latest.log file but first I should go over a few things.
 * The latest.log file will contain a list of information about what has happened since Minecraft was opened to the time it was closed. This list will likely be 10's of thousands of lines long and can even be 100's of thousands depending on how long the game has be opened.
 * The latest.log will **always** show the information from the **current or last time** the game has been started.
 * Almost all the information in the latest.log is not important. It's a log of everything that happened, not all the issues that are present. There is a very small portion of information at the very start (more-so useful for diagnosing someone else's issues) and a bit of information at the end of the log that looks very much like the stat trace covered in the "Reading Crash Reports" section.
@@ -7,4 +7,8 @@ Here I will go over what information you should be looking for in a latest.log f
 ---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/LL1.png!
 I won't go too much into detail about the first bit of information since it's not very useful for this tutorial. It does supply some useful information which can help out in very specific cases like using a wrong Forge + Minecraft versions or using 32-bit java. Here we see the forge version being loaded, _Forge Mod Loader version 14.23.5.2854_, the minecraft version being loaded, _for Minecraft 1.12.2 loading_, if a 64-bit version of java is being used, _Java HotSpot(TM) **64-Bit** Server VM_, and the operating system as well as if it's 32-bit or 64-bit _(might be specific to windows)_; 32-bit = _Windows 10:x86:10.0_. 64-Bit = _Windows 10:amd64:10.0_.
 
----WIP
+---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/LL2.png!
+These bits of information will be before each line to indicate what each line is doing. There's a few more that I didn't add since they're almost never important. This tells you if the client was doing something or the server. The most important one here is Fatal. Warnings and Errors can mostly be ignored. In my latest.log of 40k lines ~5% of lines were warnings and ~5% were errors. Yea, not super helpful with that many warnings and errors and these normally don't indicate an issue on your end nor is it likely to be causing a crash. Fatal usually means something went very wrong and should be looked at. This won't always be what caused the crash, but at this point the issue _might_ never be clear.
+
+---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/LL3.png!
+This is an example of a Fatal issue that isn't important to the crash. It might indicate an issue when we finally do get ingame, but for now this information is not important.

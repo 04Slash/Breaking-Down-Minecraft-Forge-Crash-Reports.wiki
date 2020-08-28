@@ -12,7 +12,7 @@ Crash reports that list a mod, but may not be the issue
 
 Crash reports with no valuable information - Lastest.log
 
-Add page that goes over ingame crashes
+Add page that goes over ingame crashes - maybe
 
 Briefly explain hss_err_pid to the best of my ability.
 

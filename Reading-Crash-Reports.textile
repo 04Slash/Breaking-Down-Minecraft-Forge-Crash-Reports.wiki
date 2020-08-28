@@ -29,7 +29,7 @@ The next section is the mods section. I have cut most of it out because it's not
 In some instances the mods after the errored mod may continue to be loaded. So it's always best to search the crash report for any erroring mods. In this instance we would search for UCE. Because this is a different version of minecraft (1.7.10 vs 1.12.2) the crash report is a little different.
 
 --- (Picture needed, will be added at a later date)
-In 1.14+ the crash log changes again, and the erroring mod will be clearly stated by having the word "Errored" at the end of it.
+In 1.14+ Forge made some more changes to the mods section of the crash report. The erroring mod will be clearly stated by having the word "Errored" at the end of it.
 
 ---As a closing I'm going to briefly go over what I do when given a crash report.
 # First thing's first I just take a quick look at the entire crash log, looking at the information pointed out above. The goal here is to find anything obvious or a few lines that all point towards a single mod, such as the crash above.

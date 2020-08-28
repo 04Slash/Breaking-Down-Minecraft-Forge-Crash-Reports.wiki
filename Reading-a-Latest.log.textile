@@ -1,0 +1,10 @@
+Here I will go over what information you should be looking for in a latest.log file but first I should go over a few things.
+* The latest.log file will contain a list of information about what has happened since Minecraft was opened to the time it was closed. This list will likely be 10's of thousands of lines long and can even be 100's of thousands depending on how long the game has be opened.
+* The latest.log will **always** show the information from the **current or last time** the game has been started.
+* Almost all the information in the latest.log is not important. It's a log of everything that happened, not all the issues that are present. There is a very small portion of information at the very start (more-so useful for diagnosing someone else's issues) and a bit of information at the end of the log that looks very much like the stat trace covered in the "Reading Crash Reports" section.
+* Latest.logs are not deleted after starting the game again. They are stored in .gz files (essentially a .zip file) with a name that corresponds to the date is was created (time excluded).
+
+---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/LL1.png!
+I won't go too much into detail about the first bit of information since it's not very useful for this tutorial. It does supply some useful information which can help out in very specific cases like using a wrong Forge + Minecraft versions or using 32-bit java. Here we see the forge version being loaded, _Forge Mod Loader version 14.23.5.2854_, the minecraft version being loaded, _for Minecraft 1.12.2 loading_, if a 64-bit version of java is being used, _Java HotSpot(TM) **64-Bit** Server VM_, and the operating system as well as if it's 32-bit or 64-bit _(might be specific to windows)_; 32-bit = _Windows 10:x86:10.0_. 64-Bit = _Windows 10:amd64:10.0_.
+
+---WIP

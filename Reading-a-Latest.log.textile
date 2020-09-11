@@ -1,3 +1,5 @@
+**WIP. This page is incomplete.**
+
 ---Here I will go over what information you should be looking for in a latest.log file but first I should go over a few things.
 * The latest.log file will contain a list of information about what has happened since Minecraft was opened to the time it was closed. This list will likely be 10's of thousands of lines long and can even be 100's of thousands depending on how long the game has be opened.
 * The latest.log will **always** show the information from the **current or last time** the game has been started.

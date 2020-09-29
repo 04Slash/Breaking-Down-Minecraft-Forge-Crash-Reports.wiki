@@ -3,14 +3,13 @@ Welcome to the Dissecting-Crash-Reports wiki! This wiki will be worked on over t
 Current Pages:
 
 * [Reading Crash Reports](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-Crash-Reports) - This page will go over how to read crash reports and what information you should be looking for.
+* [Reading a latest.log](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-a-Latest.log) - This page will go over what to look for in a latest.log.
 
 WIP Pages:
 
 Crash reports with mods clearly present in stat trace
 
 Crash reports that list a mod, but may not be the issue
-
-Crash reports with no valuable information - Lastest.log
 
 Add page that goes over ingame crashes - maybe
 

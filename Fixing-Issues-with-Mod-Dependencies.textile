@@ -16,5 +16,5 @@ To find what the mod dependency is requires you to go to curseforge. Here we wil
 The requires, and suggested, mod dependencies will be listed just below the changelog. Here we see that Mantle is a required dependency.
 
 ---
-!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/Depenencies%204.png!
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/Depenencies4.png!
 If you happen to know the coremod(so Mantle) but not which mods depend on mantle we can use the 'Relations' tab to figure this out. It can be a pain because modpacks are sometimes listed, or other mods that depend on the mod which you may not be using. Here we can search for both the dependency type and if we want dependencies or dependents. You will almsot always want the Required Dependency which should narrow the search down quite a bit.

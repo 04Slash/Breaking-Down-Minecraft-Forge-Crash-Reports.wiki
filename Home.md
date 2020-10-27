@@ -5,7 +5,7 @@ Current Pages:
 * [Reading Crash Reports](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-Crash-Reports) - This page will go over how to read crash reports and what information you should be looking for.
 * [Reading a latest.log](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-a-Latest.log) - This page will go over what to look for in a latest.log.
 * [Fixing Mixin Issues](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Fixing-Mixin-Issues) - This page will go over how to fix issues with mixins.
-* [Fixing Issues with Mod Dependencies](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Fixing-Issues-with-Mod-Dependencies)
+* [Fixing Issues with Mod Dependencies](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Fixing-Issues-with-Mod-Dependencies) - This page will go over how to fix issues with mod depdenencies.
 
 WIP Pages:
 

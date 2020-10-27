@@ -17,8 +17,6 @@ This is an example of a Fatal issue that isn't important to the crash. It might 
 
 ---WIP - Add section where the crash report doesn't state useful information but a small section above the crash report in the latest.log provides more information.
 
----WIP - Add 1 more section where the crash report doesn't state useful information but a small section above the crash report in the latest.log provides more information.
-
----If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the text in the bottom right.
+---If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the 'plaintext' in the bottom right.
 
 ---

@@ -30,3 +30,6 @@ Some mods support both 0.7 and 0.8 mixins. So far the only mod I have ran into i
 * DynamicSurroundings-1.12.2-3.6.0.2.jar
 * Sledgehammer-1.12.2-2.0.4.jar OR Sledgehammer-1.12.2-2.0.8-thin.jar. - The 'thin' versions shouldn't have issues with mixins.
 * Surge-1.12.2-2.0.77.jar
+---If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the 'plaintext' in the bottom right.
+
+---

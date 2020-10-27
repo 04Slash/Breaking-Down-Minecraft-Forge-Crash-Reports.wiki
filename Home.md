@@ -8,10 +8,6 @@ Current Pages:
 
 WIP Pages:
 
-Crash reports with mods clearly present in stat trace
-
-Crash reports that list a mod, but may not be the issue
-
 Add page that goes over ingame crashes - maybe
 
 Common solutions to various crashes

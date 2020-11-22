@@ -25,11 +25,12 @@ Some mods support both 0.7 and 0.8 mixins. So far the only mod I have ran into i
 **This is not a complete list.** The below listed mods are the versions using 0.7 mixins. **Anything newer will be using 0.8 unless stated otherwise.**
 * VanillaFix-1.0.10-99.jar
 * phosphor-1.12.2-0.2.6+build50-universal.jar
-* malisiscore-1.12.2-6.4.0.jar - The 6.5.1 version supports both 0.7 and 0.8, but can cause the above mentioned issues
+* malisiscore-1.12.2-6.4.0.jar - **The 6.5.1 version supports both 0.7 and 0.8, but can cause the above mentioned issues**
 * levelup2-1.3.0-shaded.jar
 * DynamicSurroundings-1.12.2-3.6.0.2.jar
-* Sledgehammer-1.12.2-2.0.4.jar OR Sledgehammer-1.12.2-2.0.8-thin.jar. - The 'thin' versions shouldn't have issues with mixins.
+* Sledgehammer-1.12.2-2.0.4.jar OR Sledgehammer-1.12.2-2.0.8-thin.jar. - **The 'thin' versions shouldn't have issues with mixins.**
 * Surge-1.12.2-2.0.77.jar
+* betterportals-0.3.7.7.jar - **No 0.8 mixin version.** If you have this mod you must downgrade every mod to the version that uses 0.7 mixins.
 
 ---If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the text in the bottom right.
 

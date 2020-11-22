@@ -22,7 +22,7 @@ If it still crashes after updating the mods, while giving the same error, then i
 Some mods support both 0.7 and 0.8 mixins. So far the only mod I have ran into is MalisisCore. However, if MalisisCore is the first mixins mod that is loaded, it will load 0.7 mixins even if every other mod you have uses 0.8. This will cause a crash. To fix this, put 3 z infront of the malisiscore.jar name, like so: zzzmalisiscore-1.12.2-6.5.1.jar. This will force it to load after some mods, however I found it still doesn't load last. If that doesn't work then you're forced to either remove malisiscore and the mods that depend on it or downgrade all other mods using mixins.
 
 ---
-**This is not a complete list The below listed mods are the latest versions that are using 0.7 mixins. Anything newer will be using 0.8 unless stated otherwise.**
+**This is not a complete list. The below listed mods are the latest versions that are using 0.7 mixins. Anything newer will be using 0.8 unless stated otherwise.**
 * VanillaFix-1.0.10-99.jar
 * phosphor-1.12.2-0.2.6+build50-universal.jar
 * malisiscore-1.12.2-6.4.0.jar - **The 6.5.1 version supports both 0.7 and 0.8, but can cause the above mentioned issues**

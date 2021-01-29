@@ -7,7 +7,7 @@ It is a lot easier to fix crashes during the modloading stage since the amount o
 
 ![](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Pictures/ingame1.png)
 
-In the top 3 red boxes we can gather some basic information. We can see the 2 mods involved are `mobsunscreen` and `whisperwoods`. Usually with "Ticking Entity | Block | World" crashes we can use Forge's config files to remove erroring entities and tile entities to fix it. You should create a backup before doing this as the results may not be ideal.
+In the top 3 red boxes we can gather some basic information. We can see the 2 mods involved are `mobsunscreen` and `whisperwoods`. Usually with "Ticking Entity | Block | World" crashes we can use Forge's config files to remove erroring entities and tile entities to fix it. You should create a backup before doing this as the results may not be ideal. The Forge config is located within the configs folder in 1.12, and within the saves/world/serverconfigs folder in newer versions.
 
 However, those settings will not fix this issue. We can look further into the 2 lines in the stacktrace, `com.kreezcraft.mobsunscreen.DamnSun.entityUpdate(DamnSun.java:24)` and `dev.itsmeow.whisperwoods.entity.EntityMoth.func_70071_h_(EntityMoth.java:102)` to try and figure out the issue. We can see that MobSunScreen is updating an entity, and that entity is a Moth from Whisperwoods. The configs of MobSunScreen allows for config options to blacklist mobs and entire mods to prevent these kinds of issues.
 

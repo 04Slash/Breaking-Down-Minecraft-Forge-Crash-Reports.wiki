@@ -16,6 +16,6 @@ Things you should always provide in the issue report, assuming there isn't a tem
 
 NEVER list forge or mod versions as "latest". This isn't a version and could even change between when you post the report and when the dev sees the issue.
 
-You can share crash reports with "pastebin":https://pastebin.com/, and latest.logs with "gist.github":https://gist.github.com/ if it's too long for pastebin. 
+You can share crash reports and logs with "Pastebin":https://pastebin.com/, "Ubuntu Pastebin":https://pastebin.ubuntu.com/, and "gist.github":https://gist.github.com/. Pastebin has a character limit which Ubuntu Pastebin and gist.github don't have. gist.gitgub requires an account to use.
 
 ---

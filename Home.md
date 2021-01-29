@@ -4,7 +4,8 @@ If you have questions about anything mentioned or want me to go over something f
 
 Current Pages:
 
-* [Reading Crash Reports](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-Crash-Reports) - This page will go over how to read crash reports and what information you should be looking for.
+* [Reading Crash Reports 1.12](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/wiki/Reading-Crash-Reports-1.12) - This page will go over how to read crash reports and what information you should be looking for.
+* [Crash Reports Changes in 1.13 and above](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/wiki/Crash-Reports-Changes-in-1.13-and-above) - This section goes over the changes that were made in the newer versions. It's still important that you read the 1.12 section since that goes over everything you will need to know.
 * [Reading a latest.log](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Reading-a-Latest.log) - This page will go over what to look for in a latest.log.
 * [Fixing Mixin Issues](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Fixing-Mixin-Issues) - This page will go over how to fix issues with mixins.
 * [Fixing Issues with Mod Dependencies](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Fixing-Issues-with-Mod-Dependencies) - This page will go over how to fix issues with mod depdenencies.

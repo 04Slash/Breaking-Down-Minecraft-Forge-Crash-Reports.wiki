@@ -1,6 +1,6 @@
 ---Before I get started I would first like to say this will mainly be covering crashes that happen during the launching portion of the game. This may help with crashes that happened in game as well however when a crash happens in game the amount of possible issues becomes greatly increased.
 
----**"This is the crash report I will be referencing throughout this page.":https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Crash%20Report%202** This is here so you can reference the entire report. I will be dissecting it as we go on, so it's not required that you look at it.
+---**"This is the crash report I will be referencing throughout this page.":https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Crash%20Reports/Crash%20Report%202** This is here so you can reference the entire report. I will be dissecting it as we go on, so it's not required that you look at it.
 
 So, you have no idea how to read a crash report and would like to learn how to do so. Hopefully by the end of this you will better understand what you need to look for. This will not cover every single crash out there. This crash report was chosen because it clearly states what the issue is, lists the mod with the issue, and has LCE which will be explained later. Not all crashes will be this clear. The other sections of this wiki should go over what you should do in the event a crash report doesn't clearly lay out the issue.
 

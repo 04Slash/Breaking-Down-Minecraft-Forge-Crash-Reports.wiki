@@ -1,4 +1,4 @@
-Welcome to the Breaking-Down-Minecraft-Forge-Crash-Reports wiki! This wiki will be worked on over time and will be updated with common solutions to various crashes with an explanation on how I go about diagnosing said crash.
+Welcome to the Breaking-Down-Minecraft-Forge-Crash-Reports wiki! This wiki will be worked on over time and will be updated with common solutions to various crashes with an explanation on how I go about diagnosing said crash. **Some pages may not be finished**.
 
 If you have questions about anything mentioned or want me to go over something feel free to submit an issue. I don't visit this page frequently but will get around to it if I ever do notice an open issue. [Feel free to send a chat message over at reddit if you want quicker answers](https://www.reddit.com/user/slash0420).
 

@@ -1,0 +1,12 @@
+---
+This section is dedicated to the changes that were made within the newer versions. The 1.12 section is still important to look over as most of the information there still applies. There are some minor formatting changes and some slight changes to where to look in the newer versions of Minecraft.
+
+---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR7.png!
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/1.14%20Changes.png!
+In 1.14+ Forge made some more changes to the mods section of the crash report. The erroring mod will be clearly stated by having the word "Errored" or "ERROR" at the end of it _(see second picture)_. It's more important in these versions that you check the mods section as well as the stacktrace. In some instances, such as "this crash report":https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Crash%20Reports/Crash%20Report%203 (or the 2 pictures above) it may list one mod in the top stacktrace (xyz.vsngamer.elevatorid or "OpenBlocks Elevator") while showing another mod as ERROR in the mods section (Apotheosis). In this situation, you should first look into the ERROR mod as that is the mod that likely is causing the issues.
+
+!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR116.png!
+It's important to note that 'ERROR' may not always show up. Sometimes this shows as something different. In this instance it shows as "Validate". In this particular issue, the above stacktrace did not provide any useful information to fixing the issue ("See here":https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR116top.png). This shows the importance of checking both the stacktrace at the top and the mods section at the bottom. The mods section seems to be more reliable and you should always look for anything that seems off down there and look into that before looking into what the stacktrace is telling you.
+
+---!https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Pictures/1.16%20new.png!
+In the event that you download a mod but not the dependency, this will clearly be listed in the section right below the top stacktrace. This should display all the information needed to download said mod dependencies. This section may also be used when multiple mods have errors when loading.

@@ -14,3 +14,6 @@ WIP Pages:
 Add page that goes over ingame crashes - maybe
 
 Common solutions to various crashes
+
+---
+If you're wondering which text editor I use it's Sublime Text 3. I use the ["Enki-Tokyo-Night"](https://github.com/enkia/enki-theme) **color scheme** with the Javascript text format which can be changed by [clicking the text in the bottom right](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Pictures/sublimetext.png).

@@ -14,3 +14,6 @@ It's important to note that @ERROR@ may not always show up. Sometimes this shows
 
 ---!https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Pictures/1.16%20new.png!
 In the event that you download a mod but not the dependency, this will clearly be listed in the section between the top stacktrace and mods section. This should display all the information needed to download said mod dependencies. This section may also be used when multiple mods have errors when loading so it may be worth taking a look at this section as well when trying to fix crashes.
+
+---!https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Pictures/datapack.png!
+You will probably notice this datapack section. For the most part, it can be ignored. The many incompatible datapacks are nothing to worry about. It just means the mods don't natively support datapacks at this time. Over time this may change since, at the time of writing this, we are still in the early stages of 1.13+ modded.

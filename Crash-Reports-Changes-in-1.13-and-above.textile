@@ -3,7 +3,7 @@ This section is dedicated to the changes that were made within the newer version
 
 ---!https://github.com/04Slash/Dissecting-Crash-Reports/raw/master/Pictures/CR4Test.png!
 !https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Pictures/FMLstate.png!
-Newer versions no longer follow the formatting shown in the first picture. Now, each mod's state will be listed beside it's version. In the second picture, this is shown as @DONE@. This is a crash report where all mods were loaded successfully, and the crash happened after mod loading. This is a crash report from 1.16.4. The ones shown below will be from previous versions however the information still applies, it just will be visually different.
+Newer versions no longer follow the formatting shown in the first picture. Now, each mod's state will be listed beside it's version. In the second picture, this is shown as @DONE@. This is a crash report where all mods were loaded successfully, and the crash happened after mod loading. This is a crash report from 1.16.4. The ones shown below will be from previous versions however the information still applies, it just will be visually different. Expect this to change slightly as well in the future.
 
 ---!https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/CR7.png!
 !https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/1.14%20Changes.png!

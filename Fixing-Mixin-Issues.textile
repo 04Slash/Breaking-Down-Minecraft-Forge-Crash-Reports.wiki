@@ -1,5 +1,5 @@
 ---
-Mixin crashes can be easily fixed by adding in "this mod":https://www.curseforge.com/minecraft/mc-mods/mixin-0-7-0-8-compatibility. No need to do anything else unless this mod, for whatever reason, doesn't work. If it doesn't work, ensure the issue you are having is actually a mixin crash and not one of the other billion possible crashes.
+**Update:** Mixin crashes can be easily fixed by adding in "this mod":https://www.curseforge.com/minecraft/mc-mods/mixin-0-7-0-8-compatibility. No need to do anything else unless this mod, for whatever reason, doesn't work. If it doesn't work, ensure the issue you are having is actually a mixin crash and not one of the other billion possible crashes.
 
 ---
 

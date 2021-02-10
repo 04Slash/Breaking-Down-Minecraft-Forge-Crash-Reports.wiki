@@ -1,4 +1,6 @@
 ---
+Mixin crashes can be easily fixed by adding in "this mod":https://www.curseforge.com/minecraft/mc-mods/mixin-0-7-0-8-compatibility. No need to do anything else unless this mod, for whatever reason, doesn't work. If it doesn't work, ensure the issue you are having is actually a mixin crash and not one of the other billion possible crashes.
+---
 This should only be a problem in 1.12.2. This is because some mods have decided to update the version of mixins that their mods are using. Mods using version 0.7 mixins are not compatible with 0.8 and will cause a crash. I will go over how to figure out what mods are using mixins and how to go about fixing it.
 
 ---

@@ -3,9 +3,9 @@ First off, we must go over how we figure out this is an issue with mod depenenci
 
 ---
 !https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/Dependencies3.png!
-A very good indication is when you see this, a _NoClassDefFoundError_. Usually you can tell what mod has the issue by looking at the information right after the error: _gigaherz/common/client/ModelHandle_. Only the first two bits are useful. 'gigaherz' is going to be the mod author's name, or the group they are a part of. The next bit usually has the mod name, but in this case it does not. Luckily the crash tells us that it's guidebook that has the issue.
+A very good indication is when you see this, a @NoClassDefFoundError@. Usually you can tell what mod has the issue by looking at the information right after the error: @gigaherz/common/client/ModelHandle@. Only the first two bits are useful. @gigaherz@ is going to be the mod author's name, or the group they are a part of. The next bit usually has the mod name, but in this case it does not. Luckily the crash tells us that it's guidebook that has the issue.
 
-From here you would look up either the mod name, if present, or the author and try and figure out which mod you are missing. By using the knowledge in the crashes section of this repository you should be able to find where the modloading has stopped by looking at the mods section.
+From here you would look up either the mod name, if present, or the author and try and figure out which mod you are missing. By using the knowledge in the crashes section of this repository you should be able to find where the mod loading has stopped by looking at the mods section.
 
 ---
 !https://github.com/04Slash/Dissecting-Crash-Reports/blob/master/Pictures/Dependencies1.png!

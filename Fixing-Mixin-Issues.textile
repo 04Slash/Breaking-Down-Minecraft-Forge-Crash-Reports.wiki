@@ -36,6 +36,4 @@ Some mods support both 0.7 and 0.8 mixins. So far the only mod I have ran into i
 * Surge-1.12.2-2.0.77.jar
 * betterportals-0.3.7.7.jar - **No 0.8 mixin version.** If you have this mod you must downgrade every mod to the version that uses 0.7 mixins.
 
----If you're wondering which text editor I use it's Sublime Text 3. I use the "Enki-Tokyo-Night":https://github.com/enkia/enki-theme **color scheme** with the Javascript text format which can be changed by clicking the text in the bottom right.
-
-***
+---

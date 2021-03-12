@@ -11,6 +11,10 @@ Current Pages:
 * [Fixing Crashes](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/wiki/Fixing-Crashes) - This page will briefly go over the steps to take when faced with a crash report.
 * [Fixing Mixin Issues](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Fixing-Mixin-Issues) - This page will go over how to fix issues with mixins.
 * [Fixing Issues with Mod Dependencies](https://github.com/04Slash/Dissecting-Crash-Reports/wiki/Fixing-Issues-with-Mod-Dependencies) - This page will go over how to fix issues with mod depdenencies.
-* [Common Crashes and Solutions](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/wiki/Common-Crashes-and-Solutions) - Here I go over common crash reports and provide solutions to them.
+* [Common Crashes and Solutions](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/wiki/Common-Crashes-and-Solutions) - Goes over the crashes with consistent fixes and can be explained easily.
+
+
+
+
 ---
 If you're wondering which text editor I use it's Sublime Text 3. I use the ["Enki-Tokyo-Night"](https://github.com/enkia/enki-theme) **color scheme** with the Javascript text format which can be changed by [clicking the text in the bottom right](https://github.com/04Slash/Breaking-Down-Minecraft-Forge-Crash-Reports/blob/master/Pictures/sublimetext.png).
